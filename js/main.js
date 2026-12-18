@@ -73,7 +73,7 @@
     var val = function (k) { return (data.get(k) || "").toString().trim(); };
     var services = data.getAll("services").join(", ") || "Not specified";
     var lines = [
-      "Consultation request from rokkemanagement.com",
+      "Consultation request from rokkemgmt.com",
       "",
       "Name: " + val("name"),
       "Phone: " + val("phone"),
