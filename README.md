@@ -26,8 +26,8 @@ To preview, open `index.html` in a browser.
 
 | Placeholder | Where | Replace with |
 |---|---|---|
-| `info@rokkemanagement.com` | All .html pages (including the `<form>` tag in contact.html), js/main.js | Real business email |
-| `rokkemanagement.com` | All .html pages, robots.txt, sitemap.xml | Final domain |
+| `Krissy@rokkemgmt.com` | All .html pages (including the `<form>` tag in contact.html), js/main.js | Real business email |
+| `rokkemgmt.com` | All .html pages, robots.txt, sitemap.xml | Final domain |
 | `G-XXXXXXXXXX` | `<head>` of every page | Google Analytics 4 Measurement ID |
 | Facebook / Instagram / LinkedIn links | Contact section | Real profile URLs (delete any you don't use) |
 | `"sameAs": []` | JSON-LD in `<head>` | The same social profile URLs |
